@@ -28,4 +28,5 @@ jobs:
         if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
     - name: Test with pytest
       run: |
-        pytest part1/test_hnsw.py
+        cd part1
+        pytest test_hnsw.py
